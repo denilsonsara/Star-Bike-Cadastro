@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADM USUARIOS</title>
+</head>
+<body>
+    
+    <h1>Administrador Buscar Usuário</h1>
+    <hr>
+
+        <label for="Buscar">Digite ID</label>
+        <input
+          type="number"
+          id="idUser"
+          name="idUser"
+          required
+          placeholder="Buscar ID"
+        />
+        <Button onclick="buscarUser()">Buscar </Button>
+               
+      
+      <p>Nome:<span id="nome"></span><p>
+      <p>Idade:<span id="area"></span></p>
+      <p>Permissões:<span id="permissoes"></span></p>
+
+        <script src="010_usuarios_ficticios.js"></script>
+
+        <button type="submit">Cadastrar</button><button type="submit">Excluir</button><button type="submit"><a href="003_selecao_botoes.html" target="_blank">voltar</a></button>
+    
+</body>
+</html>
